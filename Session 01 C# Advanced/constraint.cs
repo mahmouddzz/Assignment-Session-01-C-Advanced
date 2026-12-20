@@ -28,4 +28,10 @@ namespace Session_01_C__Advanced
         }
 
     }
+
+    //Q11)) The base class constraint ensures that the generic type T must inherit from a specific base class.
+    public class Q11<T> where T : Pair
+    {
+        public T Value { get; set; }
+    }
 }
