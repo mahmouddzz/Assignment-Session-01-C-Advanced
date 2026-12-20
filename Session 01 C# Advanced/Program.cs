@@ -39,6 +39,11 @@
             //Each constructed generic type has its own separate copy of static members
             #endregion
 
+            #region Q19
+
+            //can inherit from a generic class by specifying the type parameter or providing a specific data type
+            #endregion
+
 
 
 
