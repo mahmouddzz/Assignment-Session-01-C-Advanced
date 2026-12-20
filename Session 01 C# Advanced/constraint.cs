@@ -34,4 +34,10 @@ namespace Session_01_C__Advanced
     {
         public T Value { get; set; }
     }
+
+    //Q12)) Can apply multiple constraints using commas after the where keyword.
+    public class Q12<T> where T : class, IComparable<T>, new()
+    {
+        public T Value { get; set; }
+    }
 }
