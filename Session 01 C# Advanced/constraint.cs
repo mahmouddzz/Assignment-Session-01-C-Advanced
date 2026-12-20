@@ -11,4 +11,13 @@ namespace Session_01_C__Advanced
 
 
     }
+
+    //Q9))The new() constraint ensures that the generic type T has a public parameterless constructor.
+    public class Q9 <T> where T : new()
+    {
+        public T Create()
+        {
+            return new T();
+        }
+    }
 }
