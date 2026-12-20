@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Session_01_C__Advanced
+{
+    //Q3))Multiple type parameters allow a generic class or method to work with multiple different data types using more than one type parameter
+    internal class Pair< TKey , TValue >
+    {
+
+        public TKey key { get; set; }
+        public TValue value { get; set; }
+
+        public Pair(TKey key , TValue value)
+        {
+            key = key;
+            value = value;
+        }
+
+    }
+}
