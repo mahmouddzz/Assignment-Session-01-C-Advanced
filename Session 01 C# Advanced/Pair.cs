@@ -17,5 +17,13 @@ namespace Session_01_C__Advanced
             value = value;
         }
 
+        //Q4)) A generic method is a method that can work with different data types using a type parameter.
+
+        public static void Swap<T>(ref T first, ref T second)
+        {
+            T temp = first;
+            first = second;
+            second = temp;
+        }
     }
 }
