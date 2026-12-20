@@ -40,4 +40,10 @@ namespace Session_01_C__Advanced
     {
         public T Value { get; set; }
     }
+
+    //Q16))allows a generic type to use a more general (base) type instead of a more specific (derived) type.
+    public interface IConsumer<in T>
+    {
+        void Consume(T item);
+    }
 }
