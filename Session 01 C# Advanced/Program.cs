@@ -34,6 +34,11 @@
             //- Contravariance Allows using a more general (base) type instead of a derived type.
             #endregion
 
+            #region Q18
+
+            //Each constructed generic type has its own separate copy of static members
+            #endregion
+
 
 
 
