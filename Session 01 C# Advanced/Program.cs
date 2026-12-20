@@ -10,9 +10,13 @@
             //What is a generic class? Why use generics?
 
             //A generic class allows us to write reusable code that works with different data types without repeating the same code.
+
             #endregion
+
+            
 
 
         }
+
     }
 }
