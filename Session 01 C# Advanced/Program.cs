@@ -20,6 +20,14 @@
 
             #endregion
 
+            #region Q15
+
+            //Covariance allows a generic type to use a more derived type instead of a base type.
+            //The out keyword is used to enable covariance in generic interfaces and delegates
+
+
+            #endregion
+
 
 
 
