@@ -28,6 +28,12 @@
 
             #endregion
 
+            #region Q17
+
+            //- Covariance Allows using a more derived type instead of a base type
+            //- Contravariance Allows using a more general (base) type instead of a derived type.
+            #endregion
+
 
 
 
