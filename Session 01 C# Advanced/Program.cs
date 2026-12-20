@@ -15,7 +15,7 @@
 
             #region Q12
 
-            //The `default` keyword returns the default value of a type `T`. For example, `0` for `int` and `null` for reference types.
+            //The default keyword returns the default value of a type 
 
 
             #endregion
