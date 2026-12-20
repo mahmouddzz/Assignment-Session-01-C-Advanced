@@ -43,6 +43,13 @@ namespace Session_01_C__Advanced
             void Delete(T item);
         }
 
+        //Q7)) The struct constraint ensures that the generic type T must be a value type.
+
+        public class Container<T> where T : struct
+        {
+            public T Value { get; set; }
+        }
+
 
     }
 }
