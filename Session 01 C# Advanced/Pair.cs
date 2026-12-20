@@ -32,5 +32,17 @@ namespace Session_01_C__Advanced
         {
             return first.CompareTo(second) > 0 ? first : second;
         }
+
+
+        //Q6)) A generic interface is an interface that can work with different data types using a type parameter.
+
+        public interface IRepository<T>
+        {
+            void Add(T item);
+            T GetById(int id);
+            void Delete(T item);
+        }
+
+
     }
 }
