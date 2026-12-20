@@ -19,5 +19,13 @@ namespace Session_01_C__Advanced
         {
             return new T();
         }
+
+        //Q10)) The interface constraint ensures that the generic type T must implement a specific interface.
+
+        public class Container<T> where T : IComparable<T>
+        {
+            public T Value { get; set; }
+        }
+
     }
 }
