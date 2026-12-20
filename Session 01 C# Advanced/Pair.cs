@@ -25,5 +25,12 @@ namespace Session_01_C__Advanced
             first = second;
             second = temp;
         }
+
+        //Q5))
+
+        public static T FindMax<T>(T first, T second) where T : IComparable<T>
+        {
+            return first.CompareTo(second) > 0 ? first : second;
+        }
     }
 }
